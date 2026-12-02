@@ -6,7 +6,7 @@ Short, open write-ups of reliability findings found by reading the public JSON o
 
 - Method: static reading of the template JSON (nodes, parameters, connections, node settings). The templates were not run, and no third-party system was contacted.
 - Evidence class: author-read, not executed. These are reading findings, not incident reports; no duplicate was observed in a running system.
-- Template names and authors are withheld. The authors of the templates behind these examples were told privately in November 2026.
+- Template names and authors are withheld.
 - Parameters of some nodes are empty in the public JSON; where a conclusion rests on structure alone, the write-up says so.
 - Nothing here is a claim about any author's production deployments.
 
@@ -21,4 +21,4 @@ Short, open write-ups of reliability findings found by reading the public JSON o
 2. Where is that identifier recorded, and is it recorded before the first outside effect?
 3. If this step is retried after the remote side already succeeded, what happens?
 
-Author: Andrii Kalchuk, independent engineer, Limassol, Cyprus. AK79 is an R&D project; see https://wizardak79.com/go . A fixed-price written review of one of your own automations is described at https://wizardak79.com/services/ .
+AK79 is an R&D project; see https://wizardak79.com/go . A fixed-price written review of one of your own automations is described at https://wizardak79.com/services/ .

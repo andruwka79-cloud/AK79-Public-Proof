@@ -48,7 +48,7 @@
     },
     {
       "path": "findings/README.md",
-      "sha256": "57811ebc2bbfff9e15ef6058053163d8787880b12402c1dda2e59a0ba6aaf03d"
+      "sha256": "3b8949f9f19cd8106edc953c1ec76c56d2ef791373ee58b9e3953a9baafc91d1"
     },
     {
       "path": "harness/ambiguity_harness.py",
