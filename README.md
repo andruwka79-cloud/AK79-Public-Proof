@@ -64,6 +64,7 @@ GitHub Actions runs the same test on every push.
 - results/public_results_v1.json — machine-readable public result snapshot.
 - harness/ambiguity_harness.py — small public demonstration harness.
 - tests/test_ambiguity_harness.py — deterministic tests.
+- findings/ — open write-ups of duplicate-effect findings in public n8n templates (static reading, not executed).
 
 ## Founder story, carefully stated
 
